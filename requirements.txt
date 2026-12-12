@@ -1,0 +1,21 @@
+# NOTE: Ye project Node.js ka hai, Python ka nahi.
+# Node projects mein "requirements.txt" ki jagah package.json hota hai,
+# aur "npm install" us file ko padh kar sab kuch apne aap install kar deta hai.
+# Aapko neeche ki cheezein haath se install nahi karni, sirf Node.js chahiye.
+
+[System requirement - sirf ye ek baar install karo]
+Node.js 18 ya usse naya (LTS)   ->  https://nodejs.org
+
+[Auto-install hone wale packages (package.json se)]
+react 18.3.1
+react-dom 18.3.1
+lucide-react 0.469.0
+vite 5.4.x
+@vitejs/plugin-react 4.3.x
+tailwindcss 3.4.x
+postcss 8.4.x
+autoprefixer 10.4.x
+
+[Run karne ke commands]
+npm install
+npm run dev
